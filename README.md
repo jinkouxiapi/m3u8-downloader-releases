@@ -1,3 +1,9 @@
 # M3U8 Downloader Releases
 
-This public repository hosts signed update artifacts for M3U8 Downloader. Source code is private.
+M3U8下载器，独立研发下载引擎与浏览器插件，搭配插件可抓取视频一键下载。
+-
+项目持续更新中，已发现新问题，等有空再修复！
+
+--作者很懒--
+
+详情介绍懒得写，哈哈哈哈哈！
